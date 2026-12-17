@@ -449,12 +449,19 @@ is descriptive post-hoc work: no thresholds, no decision changed.
   [pulse_embc_paper/review/](../../../pulse_embc_paper/review/) (`SUMMARY_zh.md` is the
   Chinese summary). The category-A errors have been fixed, and the category-B analyses
   are amendment 6 above.
+- **The code and the protocol are public** (created 2026-12-17):
+  <https://github.com/ChiShengChen/tcm-pulse-age>, which is the URL given in the paper's
+  Acknowledgment. It holds every script in `experiments/pulse_va/`, the protocol and its
+  amendments (Chinese and English), this README (Chinese and English), and the plotting
+  scripts for the paper's three figures and for the graphical abstract. The datasets, the
+  `.npz` embeddings, the manuscript itself and the pre-submission reviews are not
+  included; the code is MIT and the documents are CC BY 4.0, and files derived from
+  PulseDB cannot be included because of its CC BY-NC-SA licence.
 - `\pending` slots still left to the authors (updated 2026-12-17): only "rewrote and
   verified" in the AI disclosure, which cannot be filled until the authors have actually
   rewritten the text. The authors and affiliations were filled on 2026-12-09; the code
-  repository URL was filled on 2026-12-17 as
-  <https://github.com/ChiShengChen/tcm-pulse-age> (this repository); the model used for
-  the Codex illustration was filled on 2026-12-17 as GPT-6 Sol.
+  repository URL was filled on 2026-12-17 as the public repository above; the model used
+  for the Codex illustration was filled on 2026-12-17 as GPT-6 Sol.
 - EMBC's AI policy does not allow any section to be produced entirely by an LLM, so the
   authors must rewrite the text themselves; a draft disclosure is already in the
   Acknowledgment.
