@@ -273,7 +273,7 @@ C5a 三個種子同方向。o1 上 ABP 對 PPG 的方向隨種子翻轉;o0 上�
 
 - 稿子在 [pulse_embc_paper/main.pdf](../../../pulse_embc_paper/main.pdf):正文 4 頁,第 5 頁只有參考文獻(20 篇);沒有 Type 3 字型。截稿 2027-01-24(AoE)。
 - 四份投稿前審稿和整理在 [pulse_embc_paper/review/](../../../pulse_embc_paper/review/)(`SUMMARY_zh.md` 是中文整理)。A 類錯誤已改,B 類分析就是上面的修改 6。
-- 還要作者處理的 `\pending`:作者與單位、程式碼的 repository URL、AI 揭露裡的「rewrote and verified」、Codex 畫圖用的模型名稱。
+- 還要作者處理的 `\pending`(2026-12-17 更新):只剩 AI 揭露裡的「rewrote and verified」,這一格要等作者真的改寫過正文才能填。作者與單位 2026-12-09 已填;程式碼的 repository URL 2026-12-17 填為 <https://github.com/ChiShengChen/tcm-pulse-age>(就是本 repo);Codex 畫圖用的模型 2026-12-17 填為 GPT-6 Sol。
 - EMBC 的 AI 政策不允許任何一節完全由 LLM 產生,正文要由作者改寫;Acknowledgment 已擬好揭露文字。
 - **已查(2026-12-07):PaPaGei 原論文的年齡評估。** 原論文在三個預訓練資料集(VitalDB、MESA、MIMIC-III)上做年齡回歸,依受試者切分,讀出也是 ridge 線性探測,和這裡相同。它報的 MAE 前後不一:正文寫 7.78 年,附錄表 16 寫 8.78 [8.47–8.09]。原論文沒有拿「隨機初始化的同架構」或「只用共變量」來比年齡。
 
