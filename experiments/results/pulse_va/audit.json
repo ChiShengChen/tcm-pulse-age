@@ -1,0 +1,68 @@
+{
+ "n_subjects_raw": 226,
+ "record_length_samples": [
+  2001
+ ],
+ "duplicate_raw_waveforms": [
+  [
+   "0015798",
+   "0015797"
+  ]
+ ],
+ "duplicate_raw_waveform_labels": {
+  "0015798": {
+   "age": 20,
+   "Sex": "Female",
+   "BMI": 23,
+   "SBP": 108,
+   "DBP": 60
+  },
+  "0015797": {
+   "age": 31,
+   "Sex": "Female",
+   "BMI": 20,
+   "SBP": 126,
+   "DBP": 75
+  }
+ },
+ "label_mismatch_raw_vs_cycles": {
+  "0016661": {
+   "raw": [
+    58,
+    "Male",
+    29,
+    140,
+    88
+   ],
+   "cycles": [
+    [
+     47,
+     "Male",
+     24,
+     117,
+     86
+    ]
+   ]
+  }
+ },
+ "n_cycles": 1364,
+ "n_unique_cycle_waveforms": 1363,
+ "cycles_aligned_to_raw_at_start_point": 1364,
+ "beat_period_samples_median_iqr": [
+  152.0,
+  141.0,
+  171.75
+ ],
+ "implied_median_hr_bpm": {
+  "1000 Hz": 394.7,
+  "250 Hz": 98.7,
+  "200 Hz": 78.9,
+  "150 Hz": 59.2
+ },
+ "paper_states": "device 1000 Hz, ~30 s per recording; release has ~10 cycles per subject",
+ "excluded": {
+  "0015797": "identical waveform to 0015798, different labels",
+  "0015798": "identical waveform to 0015797, different labels",
+  "0016661": "labels differ between raw and processed files"
+ }
+}

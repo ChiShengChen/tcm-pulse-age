@@ -1,0 +1,29 @@
+
+=== gq job 6972 (pulse-pilot) start 2026-12-07 16:33:25 gpu=None cwd=/tmp/claude-1000/s/168247460333/scratchpad/pulse_emb ===
+$ python3 -u pilot.py
+
+raw subjects 472 duplicate-signal groups [['0015797', '0015798']]
+    0015797 {'age': 31, 'Sex': 'Female', 'BMI': 20, 'SBP': 126, 'DBP': 75}
+    0015798 {'age': 20, 'Sex': 'Female', 'BMI': 23, 'SBP': 108, 'DBP': 60}
+peaks per 2-s record [(14, 103), (13, 94), (15, 71), (12, 66), (11, 45), (16, 42), (17, 19), (10, 18), (18, 6), (9, 4), (19, 2), (22, 1)] | usable 471 of 471
+age mean 29.8 sd 14.0 median 24; HR available 471
+
+== Age, subject-level 5-fold x5, n = 471
+  median of train ages       MAE 10.15 ± 0.02  R2 -0.157   [1s]
+  BP+BMI+sex only            MAE  9.30 ± 0.03  R2 0.233   [1s]
+  BP only                    MAE  9.65 ± 0.02  R2 0.200   [1s]
+  waveform only              MAE  8.35 ± 0.09  R2 0.333   [2s]
+  waveform + sex             MAE  8.08 ± 0.10  R2 0.384   [2s]
+  waveform + BP+BMI+sex      MAE  7.88 ± 0.08  R2 0.408   [2s]
+  BP+BMI+sex only            bias-corr fit on train: MAE 20.85  R2 -2.418
+  BP+BMI+sex only            bias-corr fit on test : MAE 20.34  R2 -2.314
+  waveform + BP+BMI+sex      bias-corr fit on train: MAE 12.35  R2 -0.430
+  waveform + BP+BMI+sex      bias-corr fit on test : MAE 11.96  R2 -0.425
+
+== 226 release (1364 cycles): 226 subjects; RandomForest(100), waveform + BP+BMI+sex
+  cycle-level 70/30 (authors)    MAE  5.28  R2 0.712
+  subject-level 5-fold           MAE  9.25  R2 0.177
+
+== 477 release (2365 rows): 151 subjects; RandomForest(100), waveform + BP+BMI+sex
+  cycle-level 70/30 (authors)    MAE  2.51  R2 0.892
+  subject-level 5-fold           MAE  9.39  R2 -0.021
