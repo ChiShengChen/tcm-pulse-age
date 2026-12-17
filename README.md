@@ -11,6 +11,15 @@ template on that task.
 The short answer is that the waveform does add information (about 1.3 years of MAE),
 and that no frozen foundation-model encoder clearly beat the mean beat.
 
+![Graphical abstract: does the pulse know your age?](pulse_embc_paper/graphical_abstract/graphical_abstract.png)
+
+*Every number in the figure is written from the result files by
+[`export_ga_data.py`](pulse_embc_paper/graphical_abstract/export_ga_data.py) into
+[`ga_data.json`](pulse_embc_paper/graphical_abstract/ga_data.json), both in this
+repository. The wrist illustration in panel 1 is AI-generated; it is a schematic, not
+the recording device, and the paper discloses it. Pulse data: Tang et al.,
+Sci. Data 12:1274 (2025), CC BY 4.0.*
+
 ## What is here
 
 | Path | Contents |
@@ -20,7 +29,7 @@ and that no frozen foundation-model encoder clearly beat the mean beat.
 | [`experiments/results/pulse_va/README.md`](experiments/results/pulse_va/README.md) | Every result, with the exact commands that produced it. |
 | [`experiments/results/pulse_va/`](experiments/results/pulse_va/) | The result tables the paper's numbers are read from (CSV/JSON). |
 | [`experiments/pulse_pilot/`](experiments/pulse_pilot/) | The pilot run **before** the protocol was written. It is here because the paper discloses that the directions of C1 and C3 were known in advance. |
-| [`pulse_embc_paper/`](pulse_embc_paper/) | The scripts that turn the result files into the paper's numbers (`paper_numbers.py`) and its three figures. |
+| [`pulse_embc_paper/`](pulse_embc_paper/) | The scripts that turn the result files into the paper's numbers (`paper_numbers.py`) and its three figures, plus the graphical abstract above and the data file behind it. Its drawing script and working files are not included. |
 
 **The protocol and the results README are written in Traditional Chinese**, the
 authors' working language. They are the working documents as they were used, not
