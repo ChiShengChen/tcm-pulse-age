@@ -27,17 +27,18 @@ Sci. Data 12:1274 (2025), CC BY 4.0.*
 | [`experiments/pulse_va/protocol.md`](experiments/pulse_va/protocol.md) | The analysis protocol, written before the main analysis, with amendments 1–7 appended and dated. Decision thresholds (C1–C5) are fixed in the original text. |
 | [`experiments/pulse_va/protocol.en.md`](experiments/pulse_va/protocol.en.md) | English translation of the protocol. The Chinese file is authoritative; every threshold, number, seed and date was checked against it mechanically. |
 | [`experiments/pulse_va/`](experiments/pulse_va/) | The analysis code: data audit and preprocessing, frozen embeddings, subject-level evaluation, the split-leakage analysis, the C5 contrastive pretraining, and the post-hoc sensitivity analyses. |
-| [`experiments/results/pulse_va/README.md`](experiments/results/pulse_va/README.md) | Every result, with the exact commands that produced it. |
+| [`experiments/results/pulse_va/README.md`](experiments/results/pulse_va/README.md) | Every result, with the exact commands that produced it. [English translation](experiments/results/pulse_va/README.en.md); the Chinese file is authoritative. |
 | [`experiments/results/pulse_va/`](experiments/results/pulse_va/) | The result tables the paper's numbers are read from (CSV/JSON). |
 | [`experiments/pulse_pilot/`](experiments/pulse_pilot/) | The pilot run **before** the protocol was written. It is here because the paper discloses that the directions of C1 and C3 were known in advance. |
 | [`pulse_embc_paper/`](pulse_embc_paper/) | The scripts that turn the result files into the paper's numbers (`paper_numbers.py`) and its three figures, plus the graphical abstract above and the data file behind it. Its drawing script and working files are not included. |
 
 **The protocol and the results README were written in Traditional Chinese**, the
 authors' working language; they are the working documents as they were used, not
-documents rewritten for publication. The protocol also has an English translation,
-[`protocol.en.md`](experiments/pulse_va/protocol.en.md). The Chinese original remains
-the authoritative version, and where the two disagree it wins. The results README has
-not been translated yet.
+documents rewritten for publication. Both now have an English translation,
+[`protocol.en.md`](experiments/pulse_va/protocol.en.md) and
+[`results/.../README.en.md`](experiments/results/pulse_va/README.en.md). The Chinese
+originals remain the authoritative versions, and where a translation disagrees with one,
+the original wins.
 
 ## What is deliberately not here
 
